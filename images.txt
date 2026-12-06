@@ -1,1 +1,1 @@
-vaultwarden_server
+talebook/talebook
