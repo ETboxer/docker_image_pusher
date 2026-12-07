@@ -1,1 +1,1 @@
-talebook:latest
+talebook/talebook:latest
